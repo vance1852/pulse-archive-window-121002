@@ -1,0 +1,3 @@
+request,reference_left,reference_right,min_overlap_ms,carry_limit_minutes,common_interval_capacity
+partial,17,18,98,3,187
+paired,17,18,122,2.4,199
