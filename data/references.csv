@@ -1,0 +1,5 @@
+ref,source_port,from_ms,until_ms,gain,min_valid_overlap_ms,max_baseline_delta
+17,0,0,245,0.999,4,105
+17,1,0,330,1.001,6,120
+18,0,210,920,1.002,4,80
+18,1,180,840,1.002,5,95

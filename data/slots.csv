@@ -1,0 +1,3 @@
+mode,from_ms,to_ms,settle_ms,collect_ms,base_channels
+partial,460,885,20,60,1
+paired,550,950,45,220,2

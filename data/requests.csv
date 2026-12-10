@@ -1,0 +1,3 @@
+case_name,group,earliest_ms,latest_ms,requires_all_channels
+P-A,can-resume,420,930,0
+P-A,paired,420,880,1
