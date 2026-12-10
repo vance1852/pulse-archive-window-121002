@@ -1,0 +1,1354 @@
+{
+      "tool": "archive_audit",
+      "version": "1.0.0",
+      "root": "/workspace",
+      "resource_contract": 35,
+      "replay_evidence": [
+        {
+          "case": "ordinary",
+          "device": "bench.elf",
+          "exit_code": 0,
+          "stdout": "pilot integral=3920.00 report=complete port-count=2\n",
+          "stdout_sha256": "ff4442c9b442d3b2b15ad7f820141c8d5f12bfb35ed1d9ee7e66de6dd4c4d8a2",
+          "elf_sha256": "74cd63089cf11117028cdba9079bb59cb486032284b9e1d2d99331619174318c",
+          "case_sha256": "6a51e0751c28da316ab1721bf4067508034d99e01b416d87c5b5d5340af27530",
+          "canonical_pair": true,
+          "invariant_ok": true
+        },
+        {
+          "case": "ordinary",
+          "device": "spare.elf",
+          "exit_code": 0,
+          "stdout": "pilot integral=3920.00 report=complete port-count=2\n",
+          "stdout_sha256": "ff4442c9b442d3b2b15ad7f820141c8d5f12bfb35ed1d9ee7e66de6dd4c4d8a2",
+          "elf_sha256": "7e9ac007eadcefef3ee9beb81518b4d83d67ede637247bb7826373c8149aaf6f",
+          "case_sha256": "6a51e0751c28da316ab1721bf4067508034d99e01b416d87c5b5d5340af27530",
+          "canonical_pair": false,
+          "invariant_ok": true
+        },
+        {
+          "case": "spliced",
+          "device": "bench.elf",
+          "exit_code": 0,
+          "stdout": "pilot integral=3920.00 report=complete port-count=2\n",
+          "stdout_sha256": "ff4442c9b442d3b2b15ad7f820141c8d5f12bfb35ed1d9ee7e66de6dd4c4d8a2",
+          "elf_sha256": "74cd63089cf11117028cdba9079bb59cb486032284b9e1d2d99331619174318c",
+          "case_sha256": "49852d0ffd90231bf9f8529cf10ae38d2e8b3d2b9f1f550623b33552fa716559",
+          "canonical_pair": false,
+          "invariant_ok": true
+        },
+        {
+          "case": "spliced",
+          "device": "spare.elf",
+          "exit_code": 0,
+          "stdout": "pilot integral=3920.00 report=complete port-count=2\n",
+          "stdout_sha256": "ff4442c9b442d3b2b15ad7f820141c8d5f12bfb35ed1d9ee7e66de6dd4c4d8a2",
+          "elf_sha256": "7e9ac007eadcefef3ee9beb81518b4d83d67ede637247bb7826373c8149aaf6f",
+          "case_sha256": "49852d0ffd90231bf9f8529cf10ae38d2e8b3d2b9f1f550623b33552fa716559",
+          "canonical_pair": true,
+          "invariant_ok": true
+        }
+      ],
+      "replay_invariant_all_ok": true,
+      "case_ledgers": [
+        {
+          "id": "ordinary",
+          "card": "spare-A",
+          "frame_count": 10,
+          "raw_total_increment": 3920,
+          "frames": [
+            {
+              "index": 0,
+              "port": 0,
+              "start_ms": 0,
+              "stop_ms": 45,
+              "increment": 360,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 0,
+                  "overlap_ms": 45,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 0,
+                    "hi": 45,
+                    "length_ms": 45,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 0,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0,
+                "counter_start": 65520,
+                "counter_stop": 74,
+                "clip_start_counter": 65520,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 1,
+              "port": 0,
+              "start_ms": 47,
+              "stop_ms": 94,
+              "increment": 380,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 0,
+                  "overlap_ms": 47,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 47,
+                    "hi": 94,
+                    "length_ms": 47,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 47,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0,
+                "counter_start": 78,
+                "counter_stop": 172,
+                "clip_start_counter": 65520,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 2,
+              "port": 1,
+              "start_ms": 91,
+              "stop_ms": 141,
+              "increment": 410,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 1,
+                  "overlap_ms": 50,
+                  "min_overlap_ms": 6,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 91,
+                    "hi": 141,
+                    "length_ms": 50,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 91,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 1.84,
+                "counter_start": 166,
+                "counter_stop": 266,
+                "clip_start_counter": 65520,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 3,
+              "port": 1,
+              "start_ms": 147,
+              "stop_ms": 192,
+              "increment": 370,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 1,
+                  "overlap_ms": 45,
+                  "min_overlap_ms": 6,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 147,
+                    "hi": 192,
+                    "length_ms": 45,
+                    "valid": true
+                  }
+                },
+                {
+                  "ref": 18,
+                  "port": 1,
+                  "overlap_ms": 12,
+                  "min_overlap_ms": 5,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 180,
+                    "hi": 192,
+                    "length_ms": 12,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 147,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 1.0856,
+                "counter_start": 278,
+                "counter_stop": 368,
+                "clip_start_counter": 65520,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 4,
+              "port": 0,
+              "start_ms": 187,
+              "stop_ms": 248,
+              "increment": 450,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 0,
+                  "overlap_ms": 58,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 187,
+                    "hi": 245,
+                    "length_ms": 58,
+                    "valid": true
+                  }
+                },
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 38,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 210,
+                    "hi": 248,
+                    "length_ms": 38,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 187,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": true,
+                "device_ref_tag": 17,
+                "zero_memory_base": 2.480504,
+                "counter_start": 358,
+                "counter_stop": 480,
+                "clip_start_counter": 65520,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 5,
+              "port": 0,
+              "start_ms": 260,
+              "stop_ms": 298,
+              "increment": 390,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 38,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 260,
+                    "hi": 298,
+                    "length_ms": 38,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 260,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 1.46349736,
+                "counter_start": 504,
+                "counter_stop": 580,
+                "clip_start_counter": 65522,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 6,
+              "port": 1,
+              "start_ms": 294,
+              "stop_ms": 337,
+              "increment": 420,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 1,
+                  "overlap_ms": 36,
+                  "min_overlap_ms": 6,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 294,
+                    "hi": 330,
+                    "length_ms": 36,
+                    "valid": true
+                  }
+                },
+                {
+                  "ref": 18,
+                  "port": 1,
+                  "overlap_ms": 43,
+                  "min_overlap_ms": 5,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 294,
+                    "hi": 337,
+                    "length_ms": 43,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 294,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": true,
+                "device_ref_tag": 17,
+                "zero_memory_base": 2.7034634424,
+                "counter_start": 572,
+                "counter_stop": 658,
+                "clip_start_counter": 65524,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 7,
+              "port": 1,
+              "start_ms": 343,
+              "stop_ms": 389,
+              "increment": 380,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 1,
+                  "overlap_ms": 46,
+                  "min_overlap_ms": 5,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 343,
+                    "hi": 389,
+                    "length_ms": 46,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 343,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 1.59504343102,
+                "counter_start": 670,
+                "counter_stop": 762,
+                "clip_start_counter": 65526,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 8,
+              "port": 0,
+              "start_ms": 385,
+              "stop_ms": 427,
+              "increment": 390,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 42,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 385,
+                    "hi": 427,
+                    "length_ms": 42,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 385,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": true,
+                "device_ref_tag": 18,
+                "zero_memory_base": 2.7810756243,
+                "counter_start": 754,
+                "counter_stop": 838,
+                "clip_start_counter": 65528,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 9,
+              "port": 0,
+              "start_ms": 440,
+              "stop_ms": 470,
+              "increment": 370,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 30,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 440,
+                    "hi": 470,
+                    "length_ms": 30,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 440,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 1.64083461834,
+                "counter_start": 864,
+                "counter_stop": 924,
+                "clip_start_counter": 65530,
+                "effective_source_port": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "spliced",
+          "card": "spare-B",
+          "frame_count": 10,
+          "raw_total_increment": 3920,
+          "frames": [
+            {
+              "index": 0,
+              "port": 0,
+              "start_ms": 0,
+              "stop_ms": 45,
+              "increment": 360,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 0,
+                  "overlap_ms": 45,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 0,
+                    "hi": 45,
+                    "length_ms": 45,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 0,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0,
+                "counter_start": 65520,
+                "counter_stop": 74,
+                "clip_start_counter": 65520,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 1,
+              "port": 0,
+              "start_ms": 47,
+              "stop_ms": 94,
+              "increment": 380,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 0,
+                  "overlap_ms": 47,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 47,
+                    "hi": 94,
+                    "length_ms": 47,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 47,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0,
+                "counter_start": 78,
+                "counter_stop": 172,
+                "clip_start_counter": 65520,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 2,
+              "port": 1,
+              "start_ms": 91,
+              "stop_ms": 141,
+              "increment": 410,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 1,
+                  "overlap_ms": 50,
+                  "min_overlap_ms": 6,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 91,
+                    "hi": 141,
+                    "length_ms": 50,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": true,
+                "device_ref_tag": 18,
+                "effective_start_ms": 84,
+                "internal_adjustment": 600
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0.62,
+                "counter_start": 166,
+                "counter_stop": 266,
+                "clip_start_counter": 65520,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 3,
+              "port": 1,
+              "start_ms": 147,
+              "stop_ms": 192,
+              "increment": 370,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 1,
+                  "overlap_ms": 45,
+                  "min_overlap_ms": 6,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 147,
+                    "hi": 192,
+                    "length_ms": 45,
+                    "valid": true
+                  }
+                },
+                {
+                  "ref": 18,
+                  "port": 1,
+                  "overlap_ms": 12,
+                  "min_overlap_ms": 5,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 180,
+                    "hi": 192,
+                    "length_ms": 12,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 17,
+                "effective_start_ms": 147,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 0.3658,
+                "counter_start": 278,
+                "counter_stop": 368,
+                "clip_start_counter": 65520,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 4,
+              "port": 0,
+              "start_ms": 187,
+              "stop_ms": 248,
+              "increment": 450,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 0,
+                  "overlap_ms": 58,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 187,
+                    "hi": 245,
+                    "length_ms": 58,
+                    "valid": true
+                  }
+                },
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 38,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 210,
+                    "hi": 248,
+                    "length_ms": 38,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": true,
+                "device_ref_tag": 17,
+                "effective_start_ms": 182,
+                "internal_adjustment": 600
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 0.835822,
+                "counter_start": 358,
+                "counter_stop": 480,
+                "clip_start_counter": 65520,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 5,
+              "port": 0,
+              "start_ms": 260,
+              "stop_ms": 298,
+              "increment": 390,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 38,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 260,
+                    "hi": 298,
+                    "length_ms": 38,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 17,
+                "effective_start_ms": 260,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 0.49313498,
+                "counter_start": 504,
+                "counter_stop": 580,
+                "clip_start_counter": 65522,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 6,
+              "port": 1,
+              "start_ms": 294,
+              "stop_ms": 337,
+              "increment": 420,
+              "calibration_hits": [
+                {
+                  "ref": 17,
+                  "port": 1,
+                  "overlap_ms": 36,
+                  "min_overlap_ms": 6,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 294,
+                    "hi": 330,
+                    "length_ms": 36,
+                    "valid": true
+                  }
+                },
+                {
+                  "ref": 18,
+                  "port": 1,
+                  "overlap_ms": 43,
+                  "min_overlap_ms": 5,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 294,
+                    "hi": 337,
+                    "length_ms": 43,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": true,
+                "device_ref_tag": 17,
+                "effective_start_ms": 288,
+                "internal_adjustment": 600
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 0.9109496382,
+                "counter_start": 572,
+                "counter_stop": 658,
+                "clip_start_counter": 65524,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 7,
+              "port": 1,
+              "start_ms": 343,
+              "stop_ms": 389,
+              "increment": 380,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 1,
+                  "overlap_ms": 46,
+                  "min_overlap_ms": 5,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 343,
+                    "hi": 389,
+                    "length_ms": 46,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 17,
+                "effective_start_ms": 343,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 17,
+                "zero_memory_base": 0.537460286538,
+                "counter_start": 670,
+                "counter_stop": 762,
+                "clip_start_counter": 65526,
+                "effective_source_port": 1
+              }
+            },
+            {
+              "index": 8,
+              "port": 0,
+              "start_ms": 385,
+              "stop_ms": 427,
+              "increment": 390,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 42,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 385,
+                    "hi": 427,
+                    "length_ms": 42,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": true,
+                "special_overlap": true,
+                "device_ref_tag": 18,
+                "effective_start_ms": 379,
+                "internal_adjustment": 600
+              },
+              "spare_replay": {
+                "port_changed": true,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0.937101569057,
+                "counter_start": 754,
+                "counter_stop": 838,
+                "clip_start_counter": 65528,
+                "effective_source_port": 0
+              }
+            },
+            {
+              "index": 9,
+              "port": 0,
+              "start_ms": 440,
+              "stop_ms": 470,
+              "increment": 370,
+              "calibration_hits": [
+                {
+                  "ref": 18,
+                  "port": 0,
+                  "overlap_ms": 30,
+                  "min_overlap_ms": 4,
+                  "eligible": true,
+                  "cover": {
+                    "lo": 440,
+                    "hi": 470,
+                    "length_ms": 30,
+                    "valid": true
+                  }
+                }
+              ],
+              "bench_replay": {
+                "port_changed": false,
+                "special_overlap": false,
+                "device_ref_tag": 18,
+                "effective_start_ms": 440,
+                "internal_adjustment": 0
+              },
+              "spare_replay": {
+                "port_changed": false,
+                "clip_source_substitution": false,
+                "device_ref_tag": 18,
+                "zero_memory_base": 0.552889925744,
+                "counter_start": 864,
+                "counter_stop": 924,
+                "clip_start_counter": 65530,
+                "effective_source_port": 0
+              }
+            }
+          ]
+        }
+      ],
+      "calibration_windows": [
+        {
+          "ref": 17,
+          "port": 0,
+          "from_ms": 0,
+          "until_ms": 245,
+          "gain": 0.999,
+          "min_valid_overlap_ms": 4,
+          "max_baseline_delta": 105
+        },
+        {
+          "ref": 17,
+          "port": 1,
+          "from_ms": 0,
+          "until_ms": 330,
+          "gain": 1.001,
+          "min_valid_overlap_ms": 6,
+          "max_baseline_delta": 120
+        },
+        {
+          "ref": 18,
+          "port": 0,
+          "from_ms": 210,
+          "until_ms": 920,
+          "gain": 1.002,
+          "min_valid_overlap_ms": 4,
+          "max_baseline_delta": 80
+        },
+        {
+          "ref": 18,
+          "port": 1,
+          "from_ms": 180,
+          "until_ms": 840,
+          "gain": 1.002,
+          "min_valid_overlap_ms": 5,
+          "max_baseline_delta": 95
+        }
+      ],
+      "dual_calibration_overlaps": [
+        {
+          "lo": 210,
+          "hi": 245,
+          "length_ms": 35,
+          "valid": true,
+          "port": 0,
+          "meets_partial_98": false,
+          "meets_paired_122": false
+        },
+        {
+          "lo": 180,
+          "hi": 330,
+          "length_ms": 150,
+          "valid": true,
+          "port": 1,
+          "meets_partial_98": true,
+          "meets_paired_122": true
+        }
+      ],
+      "schemes": {
+        "partial": {
+          "slot": 1,
+          "earliest_recoverable_ms": 480,
+          "first_slice": {
+            "lo": 480,
+            "hi": 540,
+            "length_ms": 60,
+            "valid": true
+          },
+          "packed_slices": [
+            {
+              "lo": 480,
+              "hi": 540,
+              "length_ms": 60,
+              "valid": true
+            },
+            {
+              "lo": 540,
+              "hi": 600,
+              "length_ms": 60,
+              "valid": true
+            },
+            {
+              "lo": 600,
+              "hi": 660,
+              "length_ms": 60,
+              "valid": true
+            },
+            {
+              "lo": 660,
+              "hi": 720,
+              "length_ms": 60,
+              "valid": true
+            },
+            {
+              "lo": 720,
+              "hi": 780,
+              "length_ms": 60,
+              "valid": true
+            },
+            {
+              "lo": 780,
+              "hi": 840,
+              "length_ms": 60,
+              "valid": true
+            }
+          ],
+          "packed_union": {
+            "lo": 480,
+            "hi": 840,
+            "length_ms": 360,
+            "valid": true
+          },
+          "common_interval_capacity_ms": 187,
+          "committed_window": {
+            "lo": 480,
+            "hi": 667,
+            "length_ms": 187,
+            "valid": true
+          },
+          "min_overlap_ms": 98
+        },
+        "paired": {
+          "slot": 2,
+          "earliest_recoverable_ms": 595,
+          "first_slice": {
+            "lo": 595,
+            "hi": 815,
+            "length_ms": 220,
+            "valid": true
+          },
+          "packed_slices": [
+            {
+              "lo": 595,
+              "hi": 815,
+              "length_ms": 220,
+              "valid": true
+            }
+          ],
+          "packed_union": {
+            "lo": 595,
+            "hi": 815,
+            "length_ms": 220,
+            "valid": true
+          },
+          "common_interval_capacity_ms": 199,
+          "committed_window": {
+            "lo": 595,
+            "hi": 794,
+            "length_ms": 199,
+            "valid": true
+          },
+          "min_overlap_ms": 122
+        }
+      },
+      "shared_balance_and_clock": {
+        "receipt_overlap_B_extra": {
+          "lo": 306,
+          "hi": 440,
+          "length_ms": 134,
+          "valid": true
+        },
+        "shared_integral_band_intersection": {
+          "lo": 800,
+          "hi": 880,
+          "length_ms": 80,
+          "valid": true
+        },
+        "joint_clock_core_old_back": {
+          "lo": 377,
+          "hi": 415,
+          "length_ms": 38,
+          "valid": true
+        },
+        "forward_joint_paired_commit": {
+          "lo": 595,
+          "hi": 794,
+          "length_ms": 199,
+          "valid": true
+        },
+        "forward_joint_partial_commit": {
+          "lo": 480,
+          "hi": 667,
+          "length_ms": 187,
+          "valid": true
+        }
+      },
+      "waveform_analysis": [
+        {
+          "segment": "retain-old",
+          "window_ms": {
+            "lo": 21,
+            "hi": 142,
+            "length_ms": 121,
+            "valid": true
+          },
+          "criterion_band": {
+            "lo": 18,
+            "hi": 52,
+            "length_ms": 34,
+            "valid": true
+          },
+          "joint_tolerance": 0.035,
+          "robust_source_total_q": {
+            "lo": 29.6634633811,
+            "hi": 82.3398129096,
+            "length_ms": 52.6763495285,
+            "valid": true
+          },
+          "observed_joint_port_integral": {
+            "lo": 38.7577907273,
+            "hi": 40.8133650678,
+            "length_ms": 2.05557434046,
+            "valid": true
+          },
+          "per_curve_card": [
+            {
+              "curve": "positive",
+              "card": "bench",
+              "integral_port0": 25.5375939112,
+              "integral_port1": 13.2201968161,
+              "robust_q": {
+                "lo": 30.3476310108,
+                "hi": 77.6709284873,
+                "length_ms": 47.3232974766,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 43.5629025955,
+              "clip_port0": true,
+              "clip_port1": false
+            },
+            {
+              "curve": "positive",
+              "card": "spare",
+              "integral_port0": 25.5375939112,
+              "integral_port1": 13.2201968161,
+              "robust_q": {
+                "lo": 29.6634633811,
+                "hi": 82.2398066337,
+                "length_ms": 52.5763432526,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 43.4711334802,
+              "clip_port0": true,
+              "clip_port1": false
+            },
+            {
+              "curve": "mirror",
+              "card": "bench",
+              "integral_port0": 17.2953709551,
+              "integral_port1": 23.5179941127,
+              "robust_q": {
+                "lo": 31.8481789528,
+                "hi": 78.759821044,
+                "length_ms": 46.9116420912,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 41.8884681328,
+              "clip_port0": false,
+              "clip_port1": true
+            },
+            {
+              "curve": "mirror",
+              "card": "spare",
+              "integral_port0": 17.2953709551,
+              "integral_port1": 23.5179941127,
+              "robust_q": {
+                "lo": 31.2045278707,
+                "hi": 82.3398129096,
+                "length_ms": 51.1352850389,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 41.8557865101,
+              "clip_port0": false,
+              "clip_port1": true
+            }
+          ]
+        },
+        {
+          "segment": "confirm-new",
+          "window_ms": {
+            "lo": 198,
+            "hi": 261,
+            "length_ms": 63,
+            "valid": true
+          },
+          "criterion_band": {
+            "lo": 18,
+            "hi": 51,
+            "length_ms": 33,
+            "valid": true
+          },
+          "joint_tolerance": 0.044,
+          "robust_source_total_q": {
+            "lo": 27.6536745288,
+            "hi": 81.3910943628,
+            "length_ms": 53.7374198339,
+            "valid": true
+          },
+          "observed_joint_port_integral": {
+            "lo": 35.5423603699,
+            "hi": 37.3854758274,
+            "length_ms": 1.84311545754,
+            "valid": true
+          },
+          "per_curve_card": [
+            {
+              "curve": "positive",
+              "card": "bench",
+              "integral_port0": 16.5217944697,
+              "integral_port1": 20.8636813577,
+              "robust_q": {
+                "lo": 29.6524555824,
+                "hi": 76.6292352626,
+                "length_ms": 46.9767796802,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 38.5922364785,
+              "clip_port0": false,
+              "clip_port1": true
+            },
+            {
+              "curve": "positive",
+              "card": "spare",
+              "integral_port0": 16.5217944697,
+              "integral_port1": 20.8636813577,
+              "robust_q": {
+                "lo": 29.0473278119,
+                "hi": 80.11238232,
+                "length_ms": 51.0650545081,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 38.5593968533,
+              "clip_port0": false,
+              "clip_port1": true
+            },
+            {
+              "curve": "mirror",
+              "card": "bench",
+              "integral_port0": 22.6509040856,
+              "integral_port1": 12.8914562843,
+              "robust_q": {
+                "lo": 28.2843249131,
+                "hi": 76.8693668982,
+                "length_ms": 48.585041985,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 40.4190270277,
+              "clip_port0": true,
+              "clip_port1": false
+            },
+            {
+              "curve": "mirror",
+              "card": "spare",
+              "integral_port0": 22.6509040856,
+              "integral_port1": 12.8914562843,
+              "robust_q": {
+                "lo": 27.6536745288,
+                "hi": 81.3910943628,
+                "length_ms": 53.7374198339,
+                "valid": true
+              },
+              "preclip_nominal_q_verification_only": 40.3366745451,
+              "clip_port0": true,
+              "clip_port1": false
+            }
+          ]
+        }
+      ],
+      "evidence_gaps": [
+        {
+          "code": "REQUEST_TAIL_NO_CALIB",
+          "severity": "warning",
+          "subject": "can-resume [420,930] 超出 ref18 p0 止 920",
+          "basis": "申请窗末端 [920,930] 无任何有效标定；p1 仅到 840",
+          "preserved_evidence": "data/requests.csv:P-A/can-resume；data/references.csv:ref18",
+          "boundary_ms": {
+            "lo_ms": 920,
+            "hi_ms": 930
+          }
+        },
+        {
+          "code": "PAIRED_TAIL_P1",
+          "severity": "warning",
+          "subject": "paired [420,880] 超出 ref18 p1 止 840",
+          "basis": "双通道路末端 [840,880]（且 paired 采集止于 815）",
+          "preserved_evidence": "data/requests.csv:P-A/paired；data/references.csv:ref18/p1",
+          "boundary_ms": {
+            "lo_ms": 840,
+            "hi_ms": 880
+          }
+        },
+        {
+          "code": "CURVEROW_P1_SHORT",
+          "severity": "warning",
+          "subject": "curve_row 28 个 p1 4.1ms 窗低于最小重叠 5/6ms",
+          "basis": "单行不可单独标定；聚合边界以同端口覆盖并集为准",
+          "preserved_evidence": "combinations/curve_row.csv；data/references.csv",
+          "boundary_ms": {
+            "lo_ms": 0,
+            "hi_ms": 790.7
+          }
+        },
+        {
+          "code": "EXTRA_SLICE_BEFORE_CERT",
+          "severity": "warning",
+          "subject": "extra-slice [306,575] 早于 B11 first_sync 377",
+          "basis": "新时钟未覆盖子段 [306,377]",
+          "preserved_evidence": "combinations/prior_receipts.csv:extra-slice；offset_certificates.csv:B11",
+          "boundary_ms": {
+            "lo_ms": 306,
+            "hi_ms": 377
+          }
+        },
+        {
+          "code": "BRIDGE_A_WITNESS_2MS",
+          "severity": "info",
+          "subject": "bridge-A 第二计数反解 t≈347 与 UI 末刻 345 差 2ms",
+          "basis": "回绕交叉标定的见证不确定性，不改变 345ms 展开跨度",
+          "preserved_evidence": "data/bridges.csv:bridge-A",
+          "boundary_ms": {
+            "lo_ms": 345,
+            "hi_ms": 347
+          }
+        }
+      ]
+    }

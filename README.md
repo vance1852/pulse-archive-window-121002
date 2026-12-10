@@ -14,3 +14,24 @@
 
 
 `response_curves` 给实验室独立校验的两种重叠波形。`positive.csv` 与 `mirror.csv` 来自两个无硬件的信号源交换通道。每个卡的两端同时接收两个源，静态的贡献比例区间与有限冲激响应的保留时间均在 `transfer.csv`。在公开校验端，通道标定为单位增益的一阶松弛响应，参考盘预先回零；试验卡换线前从旧窗保留的基线与公开标定盘的零初始条件分开，不能视为零起点。当 `observed` 达到 `upper_range` 时，高于标定档的读数只给下界与仪器误差。`calibration_preclip` 是独立理想观察仪给的对照，用于核验估计范围，不随新来件提供。`comparison.csv` 定义当前分组选样要比较的实际时间范围与共用容限，`cross_check.csv` 是同一来件后补的外部时标锚点及有效时段。
+
+
+## 档案审核工具 `archive_audit`（C++17）
+
+`src/archive_audit.cpp` 是可反复办理的档案审核器，只依赖 C++17 标准库与 Linux POSIX 接口，单线程、离线、不修改任何来件或原回放。CMake 会构建它并注册 6 个测试（`audit_selftest`、`audit_verify`、`audit_full`、`audit_query_ordinary/spliced/pa`），与原有 5 个台架/探针测试一起由 `ctest` 执行（全套约 0.4 s）。
+
+```sh
+cmake -S . -B build && cmake --build build -j2 && ctest --test-dir build
+# 从收到来件到生成可追溯报告（默认 --root 自动解析：参数 > $ARCHIVE_ROOT > CWD > 可执行文件上级 > /workspace）
+./build/archive_audit audit --root /workspace --out /workspace/audit_out
+# 建立查询索引 / 重新查询两案与同一份 P-A 申请的两方案答复
+./build/archive_audit ingest  --root /workspace --out /workspace/audit_out
+./build/archive_audit query ordinary --root /workspace
+./build/archive_audit query spliced  --root /workspace
+./build/archive_audit query pa       --root /workspace
+./build/archive_audit replay --root /workspace      # 2 来件 × 2 代 ELF 正常回放取证
+./build/archive_audit verify --root /workspace      # 冻结契约关键锚点回归断言
+./build/archive_audit selftest
+```
+
+`audit` 写出 `audit_report.md`（中文可追溯报告，含逐帧对齐、标定重叠带、时钟联合核、共享余额、两方案的可用批段/失效旧承诺/最早可恢复时刻、回绕计数、波形稳健包络、缺口边界与 D1–D11 复验决定）与机器可读的 `audit_report.json`；stdout 同时打印完整报告。工具实际实测：单次运行约 0.05–0.08 s、峰值 RSS ≈ 10 MiB（契约为 2 核 / 256 MiB / 35 s）。回放以 fork+管道捕获 `devices/*.elf` 的 stdout/stderr/退出码与 SHA-256，原件与 ELF 只读；缺少某通道有效区间时产出 `MISSING_CHANNEL_INTERVAL` 等缺口并保留可核对边界，不臆造标定。完整接口与结论索引见 `docs/archive_audit.md`。
