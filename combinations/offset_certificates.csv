@@ -1,0 +1,5 @@
+certificate,port,first_sync,released_sync,offset_lo_ms,offset_hi_ms,max_drift_ppm,reference_origin
+A19,0,0,430,-0.2,0.75,120,old-front
+A22,1,100,520,-0.1,1.55,160,old-back
+B09,0,345,920,-0.47,1.07,90,review
+B11,1,377,950,-0.1,1.26,150,review

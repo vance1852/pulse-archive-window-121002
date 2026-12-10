@@ -1,0 +1,4 @@
+quote,first_ms,last_ms,source_id,shared_integral_low,shared_integral_high,can_rescind
+segment-A,0,187,A19,1300,1800,0
+segment-B,230,440,A22,800,2400,0
+extra-slice,306,575,B11,220,880,1
