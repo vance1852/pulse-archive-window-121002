@@ -1,0 +1,4 @@
+revision,known_reference,port,at_ms,elapsed_ambiguity_lo,elapsed_ambiguity_hi,restrict_change_until_ms
+west-noise,18,0,121,-1.14,1.47,166
+east-held,17,1,131,-2.01,1.19,175
+replay-reset,18,1,243,-1.98,2.03,280

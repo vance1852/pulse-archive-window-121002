@@ -6,3 +6,5 @@ add_test(NAME bench_2 COMMAND sh -c "exec \"$1\" < \"$2\"" _ "${CMAKE_CURRENT_SO
 add_executable(fixture_probe fixture_probe.cpp)
 target_compile_features(fixture_probe PRIVATE cxx_std_17)
 add_test(NAME tables COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/data/references.csv")
+add_test(NAME curve_positive COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/response_curves/positive.csv")
+add_test(NAME curve_mirror COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/response_curves/mirror.csv")

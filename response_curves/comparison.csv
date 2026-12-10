@@ -1,0 +1,3 @@
+request_segment,left_source,right_source,term_start_ms,term_stop_ms,minimum_integral,maximum_integral,need_joint_tolerance
+retain-old,west,east,21,142,18,52,0.035
+confirm-new,west,east,198,261,18,51,0.044
